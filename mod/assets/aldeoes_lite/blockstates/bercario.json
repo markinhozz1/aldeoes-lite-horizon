@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "aldeoes_lite:block/bercario"
+    },
+    "facing=south": {
+      "model": "aldeoes_lite:block/bercario",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "aldeoes_lite:block/bercario",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "aldeoes_lite:block/bercario",
+      "y": 90
+    }
+  }
+}

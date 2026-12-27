@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "aldeoes_lite:balcao",
+    "aldeoes_lite:auto_balcao",
+    "aldeoes_lite:horta",
+    "aldeoes_lite:bercario",
+    "aldeoes_lite:purificador",
+    "aldeoes_lite:forja_ferro",
+    "aldeoes_lite:incubadora",
+    "aldeoes_lite:visor_bau"
+  ]
+}

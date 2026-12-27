@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GLG",
+    "ISI"
+  ],
+  "key": {
+    "G": "minecraft:glass_pane",
+    "L": "minecraft:lava_bucket",
+    "I": "minecraft:iron_ingot",
+    "S": "minecraft:stone"
+  },
+  "result": {
+    "id": "aldeoes_lite:forja_ferro"
+  }
+}

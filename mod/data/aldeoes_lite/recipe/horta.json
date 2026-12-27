@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GWG",
+    "IDI"
+  ],
+  "key": {
+    "G": "minecraft:glass_pane",
+    "W": "minecraft:water_bucket",
+    "I": "minecraft:iron_ingot",
+    "D": "minecraft:dirt"
+  },
+  "result": {
+    "id": "aldeoes_lite:horta"
+  }
+}

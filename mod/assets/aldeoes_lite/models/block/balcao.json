@@ -1,0 +1,6 @@
+{
+  "parent": "aldeoes_lite:block/gabinete",
+  "textures": {
+    "panel": "aldeoes_lite:block/panel_balcao"
+  }
+}

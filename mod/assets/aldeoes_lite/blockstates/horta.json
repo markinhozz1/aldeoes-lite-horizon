@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "aldeoes_lite:block/horta"
+    },
+    "facing=south": {
+      "model": "aldeoes_lite:block/horta",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "aldeoes_lite:block/horta",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "aldeoes_lite:block/horta",
+      "y": 90
+    }
+  }
+}

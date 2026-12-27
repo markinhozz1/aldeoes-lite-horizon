@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GFG",
+    "ICI"
+  ],
+  "key": {
+    "G": "minecraft:glass_pane",
+    "F": "minecraft:rotten_flesh",
+    "I": "minecraft:iron_ingot",
+    "C": "minecraft:mossy_cobblestone"
+  },
+  "result": {
+    "id": "aldeoes_lite:purificador"
+  }
+}
