@@ -1,6 +1,6 @@
 # Aldeões Lite
 
-Mod independente em **Rust/WASM** sob licença **MIT** para **Horizon Nightly `2026-12-25` (SDK `0342a42`, API `0.2`, Minecraft `26.4.1`)**.
+Mod independente em **Rust/WASM** sob licença **MIT** para **Horizon Nightly `2026-12-27` (SDK `050b304`, API `0.2`, Minecraft `26.4.1`)**.
 
 Todo o código Rust, modelos 3D (`gabinete.json` e miniaturas), texturas procedurais, sprite de interface, ícone (`icon.png`), receitas e traduções (`pt_br` e `en_us`) foram criados de forma original neste repositório, sem assets ou código extraídos de mods proprietários.
 
