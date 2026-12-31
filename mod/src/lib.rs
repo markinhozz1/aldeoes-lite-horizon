@@ -1067,7 +1067,7 @@ impl Hooks for Mod {
 
         let is_merchant = host
             .screen_menu()
-            .is_some_and(|m| m.merchant_offers(host).is_ok());
+            .is_some_and(|m| matches!(m.merchant_offers(host), Ok(Some(_))));
         if is_merchant {
             let rect = draw_vanilla_cycle_overlay(host, event.draw, event.screen.mouse);
             with_client_ui(|ui| {
@@ -1195,7 +1195,7 @@ impl Hooks for Mod {
         if event.key == "key.keyboard.c"
             && host
                 .screen_menu()
-                .is_some_and(|m| m.merchant_offers(host).is_ok())
+                .is_some_and(|m| matches!(m.merchant_offers(host), Ok(Some(_))))
         {
             send_action(host, vec![ACT_CYCLE_WORLD]);
             return Flow::Cancel;

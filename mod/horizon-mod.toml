@@ -1,6 +1,6 @@
 id = "aldeoes_lite"
 name = "Aldeões Lite"
-version = "0.1.0"
+version = "0.1.1"
 description = "Compact villager capture and automation cabinets (trading, farming, breeding, curing, incubating, iron forge, and inventory viewer) in pure Rust/WASM."
 authors = ["Aldeões Lite Contributors"]
 license = "MIT"
@@ -9,5 +9,5 @@ side = "both"
 capabilities = ["registries"]
 
 [wasm]
-sha512 = "05e65a35ab6c2ac7d4023ded507a08aef6de48b777556b407c598b9180adaca661f71811e34f08536bd52c617d109fe647d0fb14a4756bdeebe84c9975fd4221"
+sha512 = "cf21144ae6fa6bce8bb41bfa7e1eb65f9126f70e175b90bb4632a5aa4c66dbd6547f142aa69db1ae9dd86755519e2a436d5e7801f231ac7df136c226c8b6cfba"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

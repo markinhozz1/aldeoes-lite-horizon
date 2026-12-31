@@ -1,13 +1,13 @@
 [package]
 name = "aldeoes_lite"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 license = "MIT"
 publish = false
 description = "Compact villager capture and automation cabinets for Horizon (Minecraft 26.4.1)."
 
 [package.metadata.horizon]
-sdk = "050b30414bdb49c022cc73e0bcdee6af25f6ea6a"
+sdk = "32847fd831fbc510add5a2596e3350a8df2d0790"
 
 [dependencies]
 aldeoes-lite-core = { path = "../crates/aldeoes-lite-core" }
